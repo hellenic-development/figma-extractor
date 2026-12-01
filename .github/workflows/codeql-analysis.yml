@@ -43,7 +43,7 @@ jobs:
 
     # The Go version comes from go.mod (1.27), the same as the CI workflow.
     - name: Set up Go
-      uses: actions/setup-go@v6
+      uses: actions/setup-go@v7
       with:
         go-version-file: './go.mod'
         check-latest: true

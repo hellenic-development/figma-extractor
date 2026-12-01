@@ -39,7 +39,7 @@ jobs:
 
     steps:
     - name: Checkout repository
-      uses: actions/checkout@v6
+      uses: actions/checkout@v7
 
     # The Go version comes from go.mod (1.27), the same as the CI workflow.
     - name: Set up Go
